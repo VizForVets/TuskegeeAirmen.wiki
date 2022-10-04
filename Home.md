@@ -17,7 +17,8 @@ The 332nd Fighter Group had also distinguished itself in June 1944 when two of i
 
 Here is a link to the [project kickoff meeting video.](https://www.youtube.com/watch?v=yrC1asmPJR0)
 
-
 ## Deliverables
 
+[Timothy Blaisdell](https://www.linkedin.com/in/timothyblaisdell/) developed [this dashboard](https://public.tableau.com/app/profile/timothy.blaisdell/viz/TuskegeeAirmenChallengefinal/TuskegeeAirmenChallenge) based on a WWII era newspaper, which was a great way to tell this story.
 
+![image](https://user-images.githubusercontent.com/103294367/193715691-7f7e5c37-e97f-4ca1-928d-a741ee5152c8.png)
