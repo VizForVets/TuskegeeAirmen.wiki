@@ -13,6 +13,10 @@ The challenge aimed to tell the story of the Tuskegee Airmen. Here are some fact
 * The 332nd Fighter group was awarded the Presidential Unit Citation for its' longest bomber escort mission to Berlin, Germany on March 24, 1945. During this mission, the Tuskegee Airmen (then known as the 'Red Tails') destroyed three German ME-262 jet fighters and damaged five additional jet fighters.
 The 332nd Fighter Group had also distinguished itself in June 1944 when two of its pilots flying P-47 Thunderbolts discovered a German destroyer in the harbor of Trieste, Italy.
 
+## Data
+
+[Here is a link ](https://github.com/VizForVets/TuskegeeAirmen/raw/main/Tuskegee%20Airmen.xlsx) to the data used for this challenge.
+
 ## Kickoff Video
 
 Here is a link to the [project kickoff meeting video.](https://www.youtube.com/watch?v=yrC1asmPJR0)
